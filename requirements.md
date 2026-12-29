@@ -1,8 +1,8 @@
-# Requisitos de DEVSTUDIO
+# Requisitos de <D || M/>
 
 ## Primera entrega
 
-Construir una landing profesional en español para el estudio digital DevStudio, con identidad de software premium, modo oscuro, diseño adaptable a escritorio/tablet/Android y animaciones discretas. El eslogan principal es «Tu idea. Nuestra tecnología. Una experiencia digital.»
+Construir una landing profesional en español para el estudio digital <D || M/>, con identidad de software premium, modo oscuro, diseño adaptable a escritorio/tablet/Android y animaciones discretas. El eslogan principal es «Tu idea. Nuestra tecnología. Una experiencia digital.»
 
 La página incluye header y navegación responsive; Hero con esfera orbital procedural 3D; presentación; servicios; portfolio conceptual; sectores; proceso; diferenciales; preguntas frecuentes; contacto; footer. Los proyectos de portfolio se identifican como demostraciones y no como trabajos de clientes reales.
 

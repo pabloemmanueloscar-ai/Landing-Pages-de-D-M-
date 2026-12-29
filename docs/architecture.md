@@ -1,4 +1,4 @@
-# Arquitectura — `<D || M />` (DevStudio)
+# Arquitectura — `<D || M/>`
 
 ## Resumen técnico
 
@@ -19,7 +19,7 @@ Sitio web de estudio de diseño y desarrollo web construido sobre la arquitectur
 - Azul eléctrico: `#36A8FF`
 - Textos principales: blancos (`#FFFFFF` / `#F7F8FF`)
 - Textos secundarios: grises suaves (`#9BA3B8`)
-- Marca visible: `<D || M />` — `DISEÑO WEB.`
+- Marca visible: `<D || M/>` — `DESARROLLO WEB.`
 
 ## Organización de carpetas
 

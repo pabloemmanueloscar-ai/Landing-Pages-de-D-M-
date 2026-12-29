@@ -9,8 +9,8 @@ export function BrandMark({ compact = false, footer = false }: BrandMarkProps) {
       className={`brand-lockup${compact ? " brand-lockup--compact" : ""}${footer ? " brand-lockup--footer" : ""}`}
     >
       <img
-        src="/brand/logo-dm.png"
-        alt="<D||M/> Diseño Web"
+        src="/brand/logo-dm.svg"
+        alt="<D || M/> Desarrollo Web"
         width={867}
         height={294}
         className="brand-logo-img"

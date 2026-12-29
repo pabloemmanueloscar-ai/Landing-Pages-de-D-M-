@@ -242,7 +242,7 @@ button {
   flex: 0 0 auto;
 }
 
-/* Brand Lockup <D||M/> */
+/* Brand Lockup <D || M/> */
 .brand-lockup {
   display: inline-flex;
   align-items: center;
@@ -252,14 +252,14 @@ button {
 .brand-logo-img {
   display: block;
   width: auto;
-  height: 44px;
+  height: 68px;
   object-fit: contain;
   transition: transform 0.25s var(--ease-out), filter 0.25s var(--ease-fast);
 }
 
 .brand-lockup:hover .brand-logo-img {
   filter: drop-shadow(0 0 12px rgba(129, 92, 255, 0.45));
-  transform: scale(1.02);
+  transform: scale(1.2);
 }
 
 .brand-lockup--compact .brand-logo-img {
@@ -267,7 +267,25 @@ button {
 }
 
 .brand-lockup--footer .brand-logo-img {
-  height: 60px;
+  height: 112px;
+}
+
+.site-footer__brand-bottom .brand-logo-img {
+  animation: footer-logo-heartbeat 3s ease-in-out infinite;
+  transform-origin: center;
+}
+
+@keyframes footer-logo-heartbeat {
+  0%,
+  12%,
+  100% {
+    filter: none;
+    transform: scale(1);
+  }
+  5% {
+    filter: drop-shadow(0 0 12px rgba(129, 92, 255, 0.45));
+    transform: scale(1.2);
+  }
 }
 
 .desktop-nav {
@@ -3218,6 +3236,13 @@ button {
   padding-bottom: 48px;
 }
 
+.site-footer__brand-bottom {
+  display: flex;
+  justify-content: center;
+  padding: 30px 0;
+  border-top: 1px solid var(--line);
+}
+
 .site-footer__identity > p {
   max-width: 300px;
   margin: 18px 0 0;
@@ -3420,7 +3445,7 @@ button {
     justify-content: space-between;
   }
   .site-header .brand-logo-img {
-    height: 34px;
+    height: 48px;
   }
   .mobile-nav {
     position: relative;
@@ -3535,6 +3560,9 @@ button {
 @media (max-width: 480px) {
   .site-footer__main {
     grid-template-columns: 1fr;
+  }
+  .brand-lockup--footer .brand-logo-img {
+    height: 84px;
   }
   .back-top {
     justify-content: flex-start;

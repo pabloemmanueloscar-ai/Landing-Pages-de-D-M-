@@ -11,9 +11,6 @@ export function SiteFooter() {
       <div className="container">
         <div className="site-footer__main">
           <div className="site-footer__identity">
-            <a href="#inicio" aria-label="D || M Diseño Web, volver al inicio">
-              <BrandMark footer />
-            </a>
             <p>
               Creamos sitios web claros y profesionales para marcas,
               comercios y profesionales independientes.
@@ -55,8 +52,16 @@ export function SiteFooter() {
           </a>
         </div>
 
+        <a
+          href="#inicio"
+          className="site-footer__brand-bottom"
+          aria-label="<D || M/> Desarrollo Web, volver al inicio"
+        >
+          <BrandMark footer />
+        </a>
+
         <div className="site-footer__bottom">
-          <span>© {year} &lt;D||M/&gt; Diseño Web. Todos los derechos reservados.</span>
+          <span>© {year} &lt;D || M/&gt; Desarrollo Web. Todos los derechos reservados.</span>
           <span>
             ESTRATEGIA · DISEÑO · IMPACTO <i aria-hidden="true" />
           </span>

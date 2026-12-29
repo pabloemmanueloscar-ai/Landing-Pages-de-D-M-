@@ -51,7 +51,7 @@ export function SiteHeader() {
         <a
           className="site-header__brand"
           href="#inicio"
-          aria-label="D || M — Diseño Web, ir al inicio"
+          aria-label="<D || M/> — Desarrollo Web, ir al inicio"
         >
           <BrandMark />
         </a>

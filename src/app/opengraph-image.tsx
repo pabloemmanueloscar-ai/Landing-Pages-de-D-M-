@@ -1,7 +1,7 @@
 import { ImageResponse } from "next/og";
 
 export const dynamic = "force-static";
-export const alt = "DevStudio — diseño y desarrollo web";
+export const alt = "<D || M/> — desarrollo web";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -30,7 +30,7 @@ export default function OpenGraphImage() {
           <div style={{ fontSize: 72, lineHeight: 1.04, fontWeight: 700, letterSpacing: -3, color: "#00C8FF" }}>Una experiencia digital.</div>
         </div>
         <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", fontSize: 22, color: "#A5AABD" }}>
-          <span>DEVSTUDIO</span>
+          <span>&lt;D || M/&gt;</span>
           <span style={{ color: "#B7FF54" }}>DISEÑO · TECNOLOGÍA · INNOVACIÓN</span>
         </div>
       </div>

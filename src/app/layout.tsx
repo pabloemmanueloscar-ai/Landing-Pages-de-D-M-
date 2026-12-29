@@ -14,17 +14,16 @@ const spaceGrotesk = Space_Grotesk({
 });
 
 const siteOrigin = process.env.NEXT_PUBLIC_SITE_URL;
-const socialImage = siteOrigin ? new URL("/brand/social.png", siteOrigin).toString() : undefined;
 
 export const metadata: Metadata = {
   metadataBase: siteOrigin ? new URL(siteOrigin) : undefined,
   title: {
-    default: "<D||M/> — Diseño Web de Alto Impacto",
-    template: "%s — <D||M/>",
+    default: "<D || M/> — Desarrollo Web de Alto Impacto",
+    template: "%s — <D || M/>",
   },
   description:
     "Diseñamos sitios web serios y funcionales para profesionales, comercios y emprendedores.",
-  applicationName: "<D||M/> Diseño Web",
+  applicationName: "<D || M/> Desarrollo Web",
   keywords: [
     "diseño web",
     "agencia digital",
@@ -32,7 +31,7 @@ export const metadata: Metadata = {
     "portafolio para profesionales",
     "landing pages",
     "sitios web para comercios",
-    "D||M",
+    "<D || M/>",
   ],
   robots: {
     index: true,
@@ -41,26 +40,15 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "es_AR",
-    siteName: "<D||M/> Diseño Web",
-    title: "<D||M/> — Diseño web para profesionales y negocios.",
+    siteName: "<D || M/> Desarrollo Web",
+    title: "<D || M/> — Desarrollo web para profesionales y negocios.",
     description:
       "Sitios web claros y profesionales para profesionales y negocios locales.",
-    images: socialImage
-      ? [
-          {
-            url: socialImage,
-            width: 1200,
-            height: 630,
-            alt: "<D || M /> — Diseño y Desarrollo Web",
-          },
-        ]
-      : [],
   },
   twitter: {
     card: "summary_large_image",
-    title: "<D||M/> — Diseño Web de Alto Impacto",
+    title: "<D || M/> — Desarrollo Web de Alto Impacto",
     description: "Diseño web para profesionales y negocios.",
-    images: socialImage ? [socialImage] : [],
   },
   ...(siteOrigin ? { alternates: { canonical: "/" } } : {}),
 };
@@ -73,7 +61,7 @@ export const viewport: Viewport = {
 const jsonLd = {
   "@context": "https://schema.org",
   "@type": "ProfessionalService",
-  name: "<D||M/> Diseño Web",
+  name: "<D || M/> Desarrollo Web",
   description:
     "Creamos sitios web, portafolios profesionales y soluciones digitales adaptadas a cada cliente.",
   ...(siteOrigin ? { url: siteOrigin } : {}),

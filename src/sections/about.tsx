@@ -52,7 +52,7 @@ export function AboutSection() {
               </span>
               <span>IDENTIDAD / 001</span>
               <span>
-                <Command size={13} aria-hidden="true" /> &lt;D||M/&gt;
+                <Command size={13} aria-hidden="true" /> &lt;D || M/&gt;
               </span>
             </div>
             <div className="about-interface__canvas">

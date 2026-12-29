@@ -1,4 +1,4 @@
-# Arquitectura de DEVSTUDIO
+# Arquitectura de <D || M/>
 
 ## Aplicación principal
 
@@ -39,7 +39,7 @@ La entrega crea un modelo de documento tipado y versionado (`src/features/editor
 
 ## SEO y dominio
 
-El HTML de `/` contiene el contenido inicial sin necesitar JavaScript. Se configuran título, descripción, Open Graph y Twitter. No se inventa un dominio: canonical, `og:url` y sitemap absoluto se activarán mediante `NEXT_PUBLIC_SITE_URL` cuando DevStudio tenga dominio público real. Robots permite la landing y evita exponer rutas API futuras.
+El HTML de `/` contiene el contenido inicial sin necesitar JavaScript. Se configuran título, descripción, Open Graph y Twitter. No se inventa un dominio: canonical, `og:url` y sitemap absoluto se activarán mediante `NEXT_PUBLIC_SITE_URL` cuando <D || M/> tenga dominio público real. Robots permite la landing y evita exponer rutas API futuras.
 
 ## Comandos principales
 

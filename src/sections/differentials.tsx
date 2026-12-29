@@ -16,7 +16,7 @@ export function DifferentialsSection() {
             description="Cada decisión busca que tu marca luzca clara, profesional y coherente con tu forma de trabajar."
           />
           <div className="differentials-marker">
-            <span>D||M</span>
+            <span>&lt;D || M/&gt;</span>
             <ArrowDownRight size={18} aria-hidden="true" />
           </div>
         </div>

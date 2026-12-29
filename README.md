@@ -1,6 +1,6 @@
-# <D || M /> — Diseño Web
+# <D || M/> — Desarrollo Web
 
-Sitio de presentación de **<D || M />**, un estudio de diseño y desarrollo web para profesionales independientes, comercios, emprendedores y pequeñas empresas.
+Sitio de presentación de **<D || M/>**, un estudio de desarrollo web para profesionales independientes, comercios, emprendedores y pequeñas empresas.
 
 La propuesta incluye páginas web institucionales y profesionales, landing pages, catálogos digitales, portafolios y desarrollos web a medida. Las herramientas de administración —como caja, stock o reservas— se cotizan y desarrollan según las necesidades de cada cliente; no son una plataforma SaaS propia.
 
