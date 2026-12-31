@@ -28,9 +28,9 @@ export function HeroSection() {
 
           <p className="hero-description hero-stagger">
             Diseñamos y desarrollamos páginas web modernas y funcionales para
-            profesionales, comercios y emprendedores. También podemos crear
-            una conexión directa con tus clientes mediante tarjetas y folletos
-            que llevan a tu sitio con un QR.
+            profesionales, comercios y emprendedores. También diseñamos tarjetas
+            y folletos con un código QR para que tus clientes accedan directamente
+            a tu sitio.
           </p>
 
           <div className="hero-actions hero-stagger">

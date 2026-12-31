@@ -47,7 +47,7 @@ function LegalBrowserMockup({ asset }: { asset: string }) {
                 con perspectiva.
               </h4>
               <div className="mock-legal__cta">
-                Agendar consulta <ArrowUpRight size={10} />
+                Agendar una consulta <ArrowUpRight size={10} />
               </div>
             </div>
             <div className="mock-legal__cards">
@@ -101,7 +101,7 @@ function RestaurantDevicesMockup({ asset }: { asset: string }) {
         </div>
         <div className="mock-tablet__foot">
           <span>
-            <UtensilsCrossed size={9} /> Mar – Dom · 20:00
+            <UtensilsCrossed size={9} /> Martes a domingo · 20:00
           </span>
           <span className="mock-tablet__pill">Reservar</span>
         </div>

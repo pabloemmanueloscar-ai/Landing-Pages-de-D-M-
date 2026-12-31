@@ -9,6 +9,7 @@ import {
   RefreshCw,
   Utensils,
 } from "lucide-react";
+import Image from "next/image";
 import type { LucideIcon } from "lucide-react";
 import { services, type ServiceIcon } from "@site/data/services";
 import { BentoTiltCard } from "@site/components/ui/bento-tilt-card";
@@ -68,7 +69,7 @@ function FeaturedPreview({ icon }: { icon: ServiceIcon }) {
         <div className="bento-pf__profile">
           <span className="bento-pf__avatar" />
           <div>
-            <strong>Tu Perfil Profesional</strong>
+            <strong>Tu perfil profesional</strong>
             <small>Proyectos · Trayectoria · Contacto</small>
           </div>
           <span className="bento-pf__pill">CV / DOSSIER</span>
@@ -93,6 +94,20 @@ function FeaturedPreview({ icon }: { icon: ServiceIcon }) {
   return null;
 }
 
+function KioskPreview() {
+  return (
+    <div className="bento-preview bento-preview--kiosk">
+      <Image
+        src="/projects/kiosk-dashboard.jpg"
+        alt="Laptop mostrando un panel de análisis y gráficos de negocio"
+        width={1280}
+        height={853}
+      />
+      <span className="kiosk-dashboard__photo-credit">IMAGEN ILUSTRATIVA · PIXABAY</span>
+    </div>
+  );
+}
+
 export function ServicesSection() {
   return (
     <section className="services-section section-pad" id="servicios" aria-labelledby="services-title">
@@ -103,7 +118,7 @@ export function ServicesSection() {
             number="02"
             title="Soluciones digitales pensadas para tu actividad."
             titleId="services-title"
-            description="Diseñamos una presencia clara para que las personas puedan conocer tu trabajo, comprender tus servicios y contactar a tu negocio."
+            description="Diseñamos una presencia clara para que las personas puedan conocer tu trabajo, comprender tus servicios y ponerse en contacto con vos."
           />
           <span className="section-side-note">
             NUESTRAS
@@ -143,7 +158,9 @@ export function ServicesSection() {
                   </div>
                 </div>
 
-                {service.bentoSize === "featured" || service.bentoSize === "full" ? (
+                {service.number === "05" ? (
+                  <KioskPreview />
+                ) : service.bentoSize === "featured" || service.bentoSize === "full" ? (
                   <FeaturedPreview icon={service.icon} />
                 ) : null}
 

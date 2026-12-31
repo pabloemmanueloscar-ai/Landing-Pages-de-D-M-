@@ -18,19 +18,19 @@ export const sectors: readonly SectorItem[] = [
   {
     number: "02",
     title: "Comercios y quioscos",
-    copy: "Presencias digitales y catálogos adaptados a almacenes, kioscos, tiendas y negocios de barrio.",
+    copy: "Presencias digitales y catálogos adaptados a almacenes, quioscos, tiendas y negocios de barrio.",
     icon: "store",
   },
   {
     number: "03",
     title: "Talleres y producción",
-    copy: "Webs para presentar trabajos de carpintería, metalúrgica, ferreterías y servicios técnicos.",
+    copy: "Sitios web para talleres de carpintería, empresas metalúrgicas, ferreterías y servicios técnicos.",
     icon: "building",
   },
   {
     number: "04",
     title: "Salud y bienestar",
-    copy: "Presencia digital para odontólogos, ópticas, gimnasios, profesionales de la salud y estética.",
+    copy: "Sitios web para odontólogos y otros profesionales de la salud y la estética, así como para ópticas y gimnasios.",
     icon: "utensils",
   },
   {

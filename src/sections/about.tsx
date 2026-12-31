@@ -15,11 +15,11 @@ export function AboutSection() {
               titleId="about-title"
             />
             <p className="about-section__lead">
-              Cuando una persona necesita un profesional o un comercio, antes de decidir
-              busca información en internet. Una página propia permite <span>mostrar tu
-              trabajo, explicar tus servicios y ofrecer una vía clara de contacto</span>
-              las 24 horas. Ese enlace puede vivir en una tarjeta, un folleto, una
-              etiqueta o una publicación mediante un código QR.
+              Cuando alguien busca un profesional o un comercio, primero consulta
+              información en internet. Una página propia permite <span>mostrar tu
+              trabajo, explicar tus servicios y ofrecer una vía de contacto clara,
+              disponible las 24 horas</span>. Ese enlace puede vivir en una tarjeta,
+              un folleto, una etiqueta o una publicación mediante un código QR.
             </p>
             <div className="about-pillars">
               <div>

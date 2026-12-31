@@ -12,10 +12,10 @@ export function isWhatsAppConfigured(): boolean {
 
 export function buildWhatsAppMessage(values?: Partial<ContactValues>): string {
   if (!values || (!values.name && !values.message && !values.service)) {
-    return "Hola! Me gustaría consultar por un sitio web con <D || M/>.";
+    return "¡Hola! Me gustaría consultar por un sitio web con <D || M/>.";
   }
 
-  const lines = ["Hola! Quiero consultar por un proyecto web con <D || M/>."];
+  const lines = ["¡Hola! Quiero consultar por un proyecto web con <D || M/>."];
   if (values.name) lines.push(`Nombre: ${values.name}`);
   if (values.businessType) lines.push(`Negocio: ${values.businessType}`);
   if (values.service) lines.push(`Servicio de interés: ${values.service}`);

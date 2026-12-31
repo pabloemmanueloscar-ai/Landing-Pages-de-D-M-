@@ -13,7 +13,8 @@ const spaceGrotesk = Space_Grotesk({
   display: "swap",
 });
 
-const siteOrigin = process.env.NEXT_PUBLIC_SITE_URL;
+const siteOrigin =
+  process.env.NEXT_PUBLIC_SITE_URL ?? "https://desarrollomartintech.vercel.app";
 
 export const metadata: Metadata = {
   metadataBase: siteOrigin ? new URL(siteOrigin) : undefined,
@@ -41,9 +42,9 @@ export const metadata: Metadata = {
     type: "website",
     locale: "es_AR",
     siteName: "<D || M/> Desarrollo Web",
-    title: "<D || M/> — Desarrollo web para profesionales y negocios.",
+    title: "<D || M/> — Diseño web para profesionales y negocios.",
     description:
-      "Sitios web claros y profesionales para profesionales y negocios locales.",
+      "Sitios web claros para profesionales, comercios y negocios locales.",
   },
   twitter: {
     card: "summary_large_image",

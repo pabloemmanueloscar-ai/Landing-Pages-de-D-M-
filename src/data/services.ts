@@ -45,12 +45,13 @@ export const services: readonly ServiceItem[] = [
   },
   {
     number: "05",
-    title: "Herramientas digitales a medida",
+    title: "Sistema de gestión para kioscos",
     description:
-      "Desarrollamos soluciones según el alcance de tu negocio: caja, ingresos y egresos, stock, reservas, formularios y paneles administrativos.",
-    benefit: "Una herramienta diseñada para tu operación.",
+      "Próximamente: un sistema a medida para administrar caja, registrar ingresos y egresos, gestionar stock, leer códigos QR y organizar la facturación.",
+    benefit: "Caja, stock y movimientos en un solo sistema.",
     icon: "panel",
     bentoSize: "standard",
+    badge: "PRÓXIMAMENTE",
     contactOption: "Todavía no lo sé",
   },
   {

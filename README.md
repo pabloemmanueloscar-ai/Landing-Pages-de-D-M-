@@ -55,7 +55,7 @@ La exportación estática se genera en `out/`.
 
 ## Configuración opcional
 
-- `NEXT_PUBLIC_SITE_URL`: URL pública del sitio para canonical, Open Graph y sitemap.
+- `NEXT_PUBLIC_SITE_URL`: URL pública del sitio para canonical, Open Graph y sitemap. Si no se define, se usa `https://desarrollomartintech.vercel.app`; reemplazala si Vercel asigna otro dominio o usás uno propio.
 - `NEXT_PUBLIC_WHATSAPP_NUMBER`: número de WhatsApp con código de país, solo dígitos.
 
 El formulario no almacena consultas en un servidor. Valida los datos en el navegador y prepara el contacto por WhatsApp.
