@@ -51,7 +51,7 @@ pnpm test
 pnpm build:next
 ```
 
-La exportación estática se genera en `out/`. Vercel publica ese directorio mediante la configuración de `vercel.json`.
+La exportación estática se genera en `out/`. Vercel ejecuta `pnpm build:next` y publica ese directorio como sitio estático, sin el adaptador de servidor de Next.js.
 
 ## Configuración opcional
 
